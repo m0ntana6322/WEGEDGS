@@ -1,0 +1,38 @@
+<root>
+    <styles>
+        <include src="file://{resources}/styles/custom_game/contract_panel.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/contract_panel.js" />
+    </scripts>
+    
+    <Panel class="ContractPanelRoot">
+        <Panel class="ContractToggleButton" id="ContractToggleButton">
+            <Label class="ContractToggleText" id="ContractToggleText" text="▲" />
+        </Panel>
+        
+        <Panel class="ContractMainPanel" id="ContractMainPanel">
+            <Panel class="ContractHeader">
+                <Label class="ContractHeaderText" text="КОНТРАКТЫ" />
+            </Panel>
+            
+            <Panel class="ContractContainer" id="ContractContainer">
+                <Panel class="NoContractPanel" id="NoContractPanel">
+                    <Label class="NoContractText" text="Нет активного контракта" />
+                </Panel>
+                
+                <Panel class="ActiveContractPanel Hidden" id="ActiveContractPanel">
+                    <Panel class="ContractInfo">
+                        <Label class="ContractTitle" id="ContractTitle" text="Тестовый контракт" />
+                        <Label class="ContractDescription" id="ContractDescription" text="Описание контракта" />
+                        <Label class="ContractProgressText" id="ContractProgressText" text="0/10" />
+                    </Panel>
+                </Panel>
+                
+                <Panel class="CompletedContractPanel Hidden" id="CompletedContractPanel">
+                    <Label class="CompletedContractText" text="КОНТРАКТ ВЫПОЛНЕН!" />
+                </Panel>
+            </Panel>
+        </Panel>
+    </Panel>
+</root>

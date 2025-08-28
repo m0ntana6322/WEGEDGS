@@ -1,0 +1,17 @@
+"AddonInfo"
+{
+    "addontitle"        "StarSeries Custom"
+    "addonversion"      "1.0"
+    "addonauthor"       "OpenHands AI"
+    "addondescription"  "StarSeries Custom - система сундуков с контрактами для Dota 2"
+    "addontags"         "gameplay;contracts;chests;starseries"
+    "addonSteamAppID"   "570"
+    "addonSteamGroupID" "0"
+    "addongamemodes"
+    {
+        "starseriescustom"
+        {
+            "1"
+        }
+    }
+}

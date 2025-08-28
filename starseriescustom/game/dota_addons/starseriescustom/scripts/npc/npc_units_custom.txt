@@ -1,0 +1,77 @@
+"DOTAUnits"
+{
+    "Version"   "1"
+    
+    "npc_dota_contract_chest"
+    {
+        // Общие настройки
+        "BaseClass"                     "npc_dota_creature"
+        "Model"                         "models/props_gameplay/treasure_chest001.vmdl"
+        "SoundSet"                      "0"
+        "Level"                         "1"
+        "UnitLabel"                     "contract_chest"
+        
+        // Команда и отношения
+        "TeamName"                      "DOTA_TEAM_NEUTRALS"
+        "CombatClassAttack"             "DOTA_COMBAT_CLASS_ATTACK_BASIC"
+        "CombatClassDefend"             "DOTA_COMBAT_CLASS_DEFEND_BASIC"
+        "UnitRelationshipClass"         "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+        
+        // Характеристики
+        "ArmorPhysical"                 "0"
+        "MagicalResistance"             "0"
+        "AttackCapabilities"            "DOTA_UNIT_CAP_NO_ATTACK"
+        "AttackDamageMin"               "0"
+        "AttackDamageMax"               "0"
+        "AttackRate"                    "1.0"
+        "AttackAnimationPoint"          "0.0"
+        "AttackAcquisitionRange"        "0"
+        "AttackRange"                   "0"
+        "ProjectileModel"               ""
+        "ProjectileSpeed"               "0"
+        
+        // Здоровье и мана
+        "StatusHealth"                  "1"
+        "StatusHealthRegen"             "0"
+        "StatusMana"                    "0"
+        "StatusManaRegen"               "0"
+        
+        // Движение
+        "MovementCapabilities"          "DOTA_UNIT_CAP_MOVE_NONE"
+        "MovementSpeed"                 "0"
+        "MovementTurnRate"              "0"
+        
+        // Видимость
+        "VisionDaytimeRange"            "0"
+        "VisionNighttimeRange"          "0"
+        
+        // Размеры
+        "BoundsHullName"                "DOTA_HULL_SIZE_SMALL"
+        "RingRadius"                    "70"
+        "HealthBarOffset"               "-1"
+        
+        // Поведение
+        "AutoAttacksByDefault"          "0"
+        "CanBeDominated"                "0"
+        "HasInventory"                  "0"
+        "IsAncient"                     "0"
+        "IsNeutralUnitType"             "1"
+        "SelectOnSpawn"                 "0"
+        "IgnoreAddSummonedToSelection"  "1"
+        
+        // Способности (пустые слоты)
+        "Ability1"                      ""
+        "Ability2"                      ""
+        "Ability3"                      ""
+        "Ability4"                      ""
+        "Ability5"                      ""
+        "Ability6"                      ""
+        "Ability7"                      ""
+        "Ability8"                      ""
+        
+        // Награды
+        "BountyXP"                      "0"
+        "BountyGoldMin"                 "0"
+        "BountyGoldMax"                 "0"
+    }
+}

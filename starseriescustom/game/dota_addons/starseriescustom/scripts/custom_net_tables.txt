@@ -1,0 +1,15 @@
+"custom_net_tables"
+{
+    "contract_data"
+    {
+        "max_entries"   "64"
+    }
+    "player_contracts"
+    {
+        "max_entries"   "32"
+    }
+    "chest_locations"
+    {
+        "max_entries"   "16"
+    }
+}

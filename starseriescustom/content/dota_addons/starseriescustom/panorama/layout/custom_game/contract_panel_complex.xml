@@ -1,0 +1,74 @@
+<root>
+    <styles>
+        <include src="file://{resources}/styles/custom_game/contract_panel.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/contract_panel.js" />
+    </scripts>
+    
+    <Panel class="ContractPanelRoot">
+        <!-- Кнопка переключения видимости панели -->
+        <Panel class="ContractToggleButton" id="ContractToggleButton">
+            <Label class="ContractToggleText" id="ContractToggleText" text="◄" />
+        </Panel>
+        
+        <!-- Основная панель контрактов -->
+        <Panel class="ContractMainPanel" id="ContractMainPanel">
+            <!-- Заголовок панели -->
+            <Panel class="ContractHeader">
+                <Label class="ContractHeaderText" text="КОНТРАКТЫ" />
+            </Panel>
+            
+            <!-- Контейнер для активного контракта -->
+            <Panel class="ContractContainer" id="ContractContainer">
+                <!-- Панель отсутствия контракта -->
+                <Panel class="NoContractPanel" id="NoContractPanel">
+                    <Label class="NoContractText" text="Нет активного контракта" />
+                    <Label class="NoContractHint" text="Найдите сундук с контрактом на карте" />
+                </Panel>
+                
+                <!-- Панель активного контракта -->
+                <Panel class="ActiveContractPanel" id="ActiveContractPanel">
+                    <!-- Иконка контракта -->
+                    <Panel class="ContractIconContainer">
+                        <Image class="ContractIcon" id="ContractIcon" src="" />
+                    </Panel>
+                    
+                    <!-- Информация о контракте -->
+                    <Panel class="ContractInfo">
+                        <Label class="ContractTitle" id="ContractTitle" text="" />
+                        <Label class="ContractDescription" id="ContractDescription" text="" />
+                        
+                        <!-- Прогресс контракта -->
+                        <Panel class="ContractProgress">
+                            <Label class="ContractProgressText" id="ContractProgressText" text="0/0" />
+                            <Panel class="ContractProgressBar">
+                                <Panel class="ContractProgressFill" id="ContractProgressFill" />
+                            </Panel>
+                        </Panel>
+                        
+                        <!-- Награды -->
+                        <Panel class="ContractRewards">
+                            <Panel class="ContractReward">
+                                <Image class="RewardIcon" src="file://{images}/custom_game/gold_icon.png" />
+                                <Label class="RewardText" id="ContractGoldReward" text="0" />
+                            </Panel>
+                            <Panel class="ContractReward">
+                                <Image class="RewardIcon" src="file://{images}/custom_game/xp_icon.png" />
+                                <Label class="RewardText" id="ContractXPReward" text="0" />
+                            </Panel>
+                        </Panel>
+                    </Panel>
+                </Panel>
+            </Panel>
+            
+            <!-- Панель завершенного контракта -->
+            <Panel class="CompletedContractPanel" id="CompletedContractPanel">
+                <Label class="CompletedContractText" text="КОНТРАКТ ВЫПОЛНЕН!" />
+                <Panel class="CompletedRewards">
+                    <Label class="CompletedRewardText" id="CompletedRewardText" text="" />
+                </Panel>
+            </Panel>
+        </Panel>
+    </Panel>
+</root>

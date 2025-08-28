@@ -1,0 +1,79 @@
+// Кастомные события для системы контрактов
+
+"CustomGameEvents"
+{
+    // События от сервера к клиенту
+    "contract_system_initialized"
+    {
+        "playerID"      "short"
+    }
+    
+    "contract_assigned"
+    {
+        "id"            "string"
+        "text"          "string"
+        "description"   "string"
+        "type"          "string"
+        "required"      "short"
+        "progress"      "short"
+        "reward_gold"   "short"
+        "reward_xp"     "short"
+        "icon"          "string"
+    }
+    
+    "contract_progress_update"
+    {
+        "id"            "string"
+        "progress"      "short"
+        "required"      "short"
+    }
+    
+    "contract_completed"
+    {
+        "id"            "string"
+        "text"          "string"
+        "reward_gold"   "short"
+        "reward_xp"     "short"
+    }
+    
+    "chest_spawned"
+    {
+        "x"             "float"
+        "y"             "float"
+        "z"             "float"
+        "spawn_point"   "string"
+    }
+    
+    "chest_picked_up"
+    {
+        "x"             "float"
+        "y"             "float"
+        "z"             "float"
+        "playerID"      "short"
+    }
+    
+    "hero_spawned"
+    {
+        "playerID"      "short"
+    }
+    
+    // События от клиента к серверу
+    "contract_chest_picked_up"
+    {
+        "PlayerID"      "short"
+        "x"             "float"
+        "y"             "float"
+        "z"             "float"
+    }
+    
+    "ui_panel_closed"
+    {
+        "PlayerID"      "short"
+    }
+    
+    "toggle_contract_panel"
+    {
+        "PlayerID"      "short"
+        "isVisible"     "bool"
+    }
+}
